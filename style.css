@@ -1,0 +1,36 @@
+@font-face{font-family:Shoulders;src:url(BigShoulders.woff2) format("woff2");font-weight:400 900;font-display:block}
+@font-face{font-family:Schib;src:url(Schibsted.woff2) format("woff2");font-weight:400 900;font-display:swap}
+:root{--ui:Schib,system-ui,sans-serif;--side:max(20px,5vw);--fade:.28s;color:#f2f0e6;background:#4a5560}
+body{font:500 clamp(17px,1.32vw,21px)/1.42 var(--ui)}
+h1,h2{font:800 clamp(44px,7vw,120px)/.9 Shoulders,Impact,sans-serif;text-transform:uppercase;letter-spacing:-.005em}
+h1{font-size:clamp(72px,11.5vw,200px)}
+h2+p,h1+p,h2+ul{margin-top:.75em} p+p{margin-top:.55em}
+nav a,#pause{font-weight:700}
+.film nav,.film #pause{background:#22262be6;border-radius:10px}.film nav{margin-left:-14px;padding:0 6px}.film #pause{margin-right:-14px;padding:14px}
+p a{padding:7px 0;font-weight:700;text-decoration-color:#f2c230;text-decoration-thickness:3px}
+/* the still shown while the film loads: the same picture as its first moment, lined up on him at every window size */
+.loading #film{background:url(sheets/first-wide.webp) 47% 0/auto 100% no-repeat}
+@media (max-width:860px),(max-aspect-ratio:1/1){.loading #film{background:url(sheets/first-tall.webp) 43% 0/auto 100% no-repeat}}
+@media (max-width:860px) and (max-height:699.9px),(max-aspect-ratio:1/1) and (max-height:699.9px){.loading #film{background-image:url(sheets/first-short.webp)}}
+.film section{left:var(--side);bottom:7vh;width:max-content;max-width:41vw;clip-path:inset(0 100% 0 0);transition:clip-path var(--fade) ease-out,opacity 0s var(--fade),visibility 0s var(--fade)}
+.film section.on{clip-path:inset(-8px -8px -8px -8px);transition-delay:0s}.loading section.on{clip-path:none}
+.film section>p{max-width:38ch}.film .nosh>p{max-width:42ch}
+/* one project at a time. The next one comes in from the right and the last one leaves to the left, the way the track goes by */
+.film .projects{max-width:66vw;--swipe:.5s cubic-bezier(.3,.7,.2,1)}
+.film .projects.on{clip-path:inset(-8px -100vw -8px -50vw)}
+.film .projects h2{white-space:nowrap}
+.film .projects ul{display:grid;max-width:41vw}
+.film .projects li{grid-area:1/1;opacity:0;visibility:hidden;transform:translateX(46vw);transition:transform var(--swipe),opacity .3s ease,visibility 0s .5s}
+.film .projects li.gone{transform:translateX(-48vw)}
+.film .projects li.on{opacity:1;visibility:visible;transform:none;transition-delay:0s}
+.film .projects p{max-width:38ch;font-size:clamp(18px,1.5vw,24px)}
+.film .contact p{font-size:clamp(20px,1.7vw,26px)}
+@media (max-width:860px),(max-aspect-ratio:1/1){
+ .film section,.film .projects{left:var(--side);right:var(--side);width:auto;max-width:none;bottom:auto;top:62svh}
+ h1{font-size:clamp(76px,25vw,150px)}h2{font-size:clamp(42px,13vw,84px)}
+ .film .projects{--swipe:.42s cubic-bezier(.3,.7,.2,1)}.film .projects li{transform:translateX(100vw)}.film .projects li.gone{transform:translateX(-100vw)}.film .projects p{max-width:none;font-size:19px}.film .projects h2{white-space:normal}.film .projects ul{max-width:none}
+ h2+p,h1+p,h2+ul{margin-top:.5em}
+}
+@media (max-width:860px) and (max-height:700px){.film section,.film .projects{top:55svh}h1{font-size:62px}h2{font-size:34px}body{font-size:16px;line-height:1.36}.film .projects p{font-size:17px}}
+@media (max-height:480px) and (min-width:600px){.film section>p,.film .nosh>p{max-width:54ch}}
+::selection{background:#f2c230;color:#22262b}

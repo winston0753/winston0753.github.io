@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Winston Tang. I attack AI agents.</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Winston Tang is an AI security engineer in San Francisco, focused on red teaming AI agents.">
+<meta name="theme-color" content="#4a5560">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="canonical" href="https://winston0753.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Winston Tang. I attack AI agents.">
+<meta property="og:description" content="AI security engineer in San Francisco, focused on red teaming AI agents.">
+<meta property="og:url" content="https://winston0753.github.io/">
+<meta property="og:image" content="https://winston0753.github.io/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<script>
+// The first moment: his name over a still of the road, until the film is ready to run. No film after 15 seconds: the plain page.
+(function (c) { c.add('film', 'loading'); window.plain = function () { if (c.contains('loading')) c.remove('film', 'loading'); }; setTimeout(plain, 15000); })(document.documentElement.classList);
+</script>
+<link rel="preload" as="image" href="sheets/first-wide.webp" media="(min-width: 860.1px) and (min-aspect-ratio: 1001/1000)" fetchpriority="high">
+<link rel="preload" as="image" href="sheets/first-tall.webp" media="(max-width: 860px) and (min-height: 700px), (max-aspect-ratio: 1/1) and (min-height: 700px)" fetchpriority="high">
+<link rel="preload" as="image" href="sheets/first-short.webp" media="(max-width: 860px) and (max-height: 699.9px), (max-aspect-ratio: 1/1) and (max-height: 699.9px)" fetchpriority="high">
+<link rel="preload" as="font" type="font/woff2" href="BigShoulders.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="Schibsted.woff2" crossorigin>
+<link rel="stylesheet" href="core/base.css">
+<link rel="stylesheet" href="style.css">
+<link rel="modulepreload" href="core/show.js">
+<link rel="modulepreload" href="core/cast.js">
+<link rel="modulepreload" href="core/stage.js">
+<link rel="modulepreload" href="core/page.js">
+<link rel="modulepreload" href="core/gear.js">
+<link rel="modulepreload" href="core/figure.js">
+<link rel="modulepreload" href="scenes/road.js">
+<link rel="modulepreload" href="scenes/track.js">
+<link rel="modulepreload" href="scenes/trail.js">
+<link rel="modulepreload" href="scenes/court.js">
+<link rel="preload" as="fetch" href="core/film.pack.json" crossorigin>
+<link rel="preload" as="fetch" href="core/athlete.json" crossorigin>
+<link rel="preload" as="fetch" href="core/film.json" crossorigin>
+<script type="module" src="main.js" onerror="plain()"></script>
+</head>
+<body>
+<a class="skip" href="#work">Skip to my work</a>
+<canvas id="film" aria-hidden="true"></canvas>
+<header>
+  <nav aria-label="Sections"><a href="#work">Work</a><a href="#nosh">Nosh</a><a href="#hobbies">Hobbies</a><a href="#contact">Contact</a></nav>
+  <button id="pause" type="button" hidden aria-label="Pause motion" data-pause="Pause" data-play="Play"><span>Pause</span></button>
+</header>
+<main>
+  <section id="hero" class="hero on">
+    <h1>Winston Tang</h1>
+    <p>I'm an AI security engineer focused on red teaming AI agents.</p>
+  </section>
+  <section id="work" class="work">
+    <h2>Agents get real tools</h2>
+    <p>I red team agentic systems. I build harnesses that find the vulnerabilities in agents and the sandboxes they run in, then exploit them.</p>
+  </section>
+  <section id="projects" class="projects">
+    <h2>Things I've worked on</h2>
+    <ul>
+        <li><p>Attack harnesses for agentic systems and agent sandboxes. A model runs the attacks, so nobody is at the keyboard.</p></li>
+        <li><p>At BrainChip, I built a live test platform for sensors that work like an eye, and made the image processing 10x faster.</p></li>
+        <li><p>A tool that keeps a conversation going to get a model to break its rules. It worked on 82% of 120+ goals.</p></li>
+        <li><p>My master's paper: can Reddit predict the stock market? Barely. Close to a coin flip. <a target="_blank" rel="noopener" href="https://github.com/winston0753/altfore">Code</a></p></li>
+    </ul>
+  </section>
+  <section id="nosh" class="nosh">
+    <h2>Nosh picks one dish</h2>
+    <p>An iPhone app I'm building on my own. It samples to choose a cuisine: each one gets a random draw, weighted by the meals you've liked, and the highest draw wins. Something new still gets a turn.</p>
+    <p><a target="_blank" rel="noopener" href="https://github.com/winston0753/nosh">Nosh on GitHub</a></p>
+  </section>
+  <section id="hobbies" class="hobbies">
+    <h2>San Francisco</h2>
+    <p>I live here, and I like to travel. The flags are the places I've been. I ride, run, hike with a heavy pack and play badminton. I speak English, Mandarin and Japanese, and I'm learning French.</p>
+  </section>
+  <section id="contact" class="contact">
+    <h2>Get in touch</h2>
+    <p><a target="_blank" rel="noopener" href="winston-tang-resume.pdf">Resume</a><a target="_blank" rel="noopener" href="https://www.linkedin.com/in/winston0753">LinkedIn</a><a target="_blank" rel="noopener" href="https://github.com/winston0753">GitHub</a></p>
+  </section>
+</main>
+</body>
+</html>
